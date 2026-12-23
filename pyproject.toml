@@ -9,7 +9,7 @@ description = "glTF sample using metashade"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "metashade>=0.6.0",
+    "metashade>=0.6.2",
     "pygltflib==1.16.5"
 ]
 
